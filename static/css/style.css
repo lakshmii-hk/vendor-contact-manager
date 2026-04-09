@@ -1,0 +1,146 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background-color: #9ea1a5;
+}
+
+/* Sidebar */
+.sidebar {
+    width: 240px;
+    min-height: 100vh;
+    background: linear-gradient(180deg, #1e293b, #0f172a);
+    position: fixed;
+}
+
+.sidebar h4 {
+    font-weight: 600;
+}
+
+.sidebar .nav-link {
+    color: #cbd5e1;
+    padding: 12px 15px;
+    border-radius: 8px;
+    margin-bottom: 8px;
+    transition: 0.3s ease;
+}
+
+.sidebar .nav-link:hover {
+    background: #334155;
+    color: #fff;
+    transform: translateX(5px);
+}
+
+/* Content area */
+.content {
+    margin-left: 240px;
+    padding: 40px;
+}
+
+/* Home Page */
+.home-hero {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url('/static/images/home.jpg');
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+}
+
+/* Auth Pages */
+.auth-container {
+    height: 100vh;
+    background: linear-gradient(rgba(0,0,0,.6), rgba(0,0,0,.6)),
+    url('/static/images/login.jpg');
+    background-size: cover;
+    background-position: center;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.auth-container .card {
+    width: 400px;
+    border-radius: 15px;
+}
+
+/* Cards */
+.card {
+    border-radius: 15px;
+    border: none;
+}
+
+/* Stat Cards */
+.stat-card {
+    background: linear-gradient(135deg, #2563eb, #1e3a8a);
+    color: white;
+    border-radius: 15px;
+    transition: 0.3s ease;
+}
+
+.stat-card:hover {
+    transform: translateY(-5px);
+}
+
+/* Vendors table header */
+.table thead {
+    background: #0f172a;
+    color: white;
+}
+
+/* Buttons */
+.btn-primary {
+    background: #4f7dde;
+    border: none;
+}
+
+.btn-primary:hover {
+    background: #1e40af;
+}
+
+/* Page animations */
+.content {
+    animation: fadeIn 0.5s ease-in-out;
+}
+
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px);}
+    to { opacity: 1; transform: translateY(0);}
+
+}
+
+/* Vendors Page Background */
+.vendors-bg {
+    min-height: 100vh;
+    background: linear-gradient(rgba(15,23,42,0.8), rgba(15,23,42,0.8)),
+    url('../images/vendors.jpg');
+    background-size: cover;
+    background-position: center;
+    border-radius: 15px;
+    color: white;
+}
+
+.vendors-bg .card {
+    background: rgba(255,255,255,0.95);
+    color: black;
+}
+
+.vendors-bg table {
+    color: black;
+}
+
+/* Back to Login Button */
+.back-link {
+    font-size: 14px;
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: 500;
+    transition: 0.3s ease;
+}
+
+.back-link:hover {
+    color: #1e40af;
+    text-decoration: underline;
+}
