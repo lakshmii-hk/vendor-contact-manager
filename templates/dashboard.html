@@ -1,0 +1,43 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="mb-4">
+    <h2>Dashboard Overview</h2>
+    <p class="text-muted">Welcome back, {{ current_user.username }} 👋</p>
+</div>
+
+<div class="row g-4">
+    <div class="col-md-4">
+        <div class="card stat-card p-4 shadow">
+            <h5>Total Vendors</h5>
+            <h2>{{ total }}</h2>
+        </div>
+    </div>
+
+    <div class="col-md-8">
+        <div class="card shadow p-4">
+            <h5>Vendor Analytics</h5>
+            <canvas id="vendorChart"></canvas>
+        </div>
+    </div>
+</div>
+
+<script>
+const ctx = document.getElementById('vendorChart');
+new Chart(ctx, {
+    type: 'line',
+    data: {
+        labels: ['Total Vendors'],
+        datasets: [{
+            label: 'Vendors',
+            data: ['{{ total }}'],
+            borderColor: '#2563eb',
+            backgroundColor: 'rgba(37,99,235,0.2)',
+            fill: true,
+            tension: 0.4
+        }]
+    }
+});
+</script>
+
+{% endblock %}

@@ -1,0 +1,20 @@
+{% extends "base.html" %}
+{% block content %}
+
+<h3>Generate Bill</h3>
+
+<form method="POST">
+    <select name="product_id" required>
+        {% for product in products %}
+        <option value="{{ product[0] }}">
+            {{ product[2] }} - ₹{{ product[3] }}
+        </option>
+        {% endfor %}
+    </select>
+
+    <input type="number" name="quantity" placeholder="Quantity" required>
+
+    <button type="submit">Generate</button>
+</form>
+
+{% endblock %}

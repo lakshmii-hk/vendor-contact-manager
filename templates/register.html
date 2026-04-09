@@ -1,0 +1,40 @@
+{% extends "base.html" %}
+{% block content %}
+
+<div class="auth-container">
+    <div class="card shadow p-4 position-relative">
+
+        <!-- 🔥 Back Button Top Left -->
+        <a href="{{ url_for('login') }}" 
+           class="back-link position-absolute top-0 start-0 m-3">
+            ← Back to Login
+        </a>
+
+        <h3 class="text-center mb-4 mt-4">Create Account</h3>
+
+        <form method="POST">
+            <div class="mb-3">
+                <label class="form-label">Username</label>
+                <input type="text" name="username" class="form-control" required>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label">Password</label>
+                <input type="password" name="password" class="form-control" required>
+            </div>
+
+            <!-- <div class="mb-4">
+                <label class="form-label">Role</label>
+                <select name="role" class="form-select">
+                    <option value="user">User</option>
+                    <option value="admin">Admin</option>
+                </select>
+            </div> -->
+
+            <button class="btn btn-success w-100">Register</button>
+        </form>
+
+    </div>
+</div>
+
+{% endblock %}
